@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Questions about a game or an issue with the app? Email the SixFour team.">
+  <title>SixFour support</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --paper: #fcf8f1;
+      --ink: #30241c;
+      --muted: #625345;
+      --rule: #d7c7b5;
+      --accent: #79401f;
+      --wash: #f0dfc9;
+      --button: #61351f;
+      --button-text: #fffaf1;
+      --focus: #005e91;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --paper: #1d1915;
+        --ink: #fcf1e2;
+        --muted: #d4c4b3;
+        --rule: #5e4d3e;
+        --accent: #efb788;
+        --wash: #3e3024;
+        --button: #f1c699;
+        --button-text: #321f12;
+        --focus: #7bc9fc;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      max-width: 51rem;
+      padding: 0 clamp(1.25rem, 5vw, 3rem);
+      margin: auto;
+      background: var(--paper);
+      color: var(--ink);
+      font: 1rem/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      overflow-wrap: anywhere;
+    }
+    a { color: var(--accent); text-underline-offset: .24em; }
+    a:hover { text-decoration-thickness: .14em; }
+    :focus-visible { outline: 3px solid var(--focus); outline-offset: 4px; }
+    .skip { position: absolute; top: -10rem; padding: .6rem; background: var(--paper); }
+    .skip:focus { top: .5rem; }
+    header, nav, footer, .brand, .email, .intro {
+      display: flex;
+      align-items: center;
+      gap: .7rem;
+    }
+    header, footer, .intro { justify-content: space-between; }
+    header, nav, footer { flex-wrap: wrap; }
+    header, footer { padding-block: 1rem; }
+    header { border-bottom: 1px solid var(--rule); }
+    .brand { font-size: 1.15rem; font-weight: 700; letter-spacing: -.025em; }
+    .brand svg { color: var(--accent); }
+    nav { gap: .15rem; font-size: .925rem; }
+    nav a, footer a { display: inline-flex; align-items: center; min-height: 2.75rem; }
+    nav a { padding-inline: .62rem; }
+    [aria-current] {
+      text-decoration: none;
+      color: var(--ink);
+      font-weight: 650;
+      background: var(--wash);
+      border-radius: .55rem;
+    }
+    .intro { gap: 1.8rem; margin-block: clamp(2rem, 6vw, 3.75rem) 1.25rem; }
+    .rook { flex: 0 0 9rem; color: var(--accent); }
+    h1, h2 { font-family: Georgia, "Times New Roman", serif; letter-spacing: -.035em; }
+    h1 { margin: 0; font-size: clamp(2.15rem, 6.7vw, 3.5rem); line-height: 1.12; }
+    h2 { font-size: clamp(1.7rem, 4vw, 2.15rem); line-height: 1.2; margin: 2.3rem 0 1rem; }
+    p { margin: 0; color: var(--muted); }
+    .intro p { font-size: 1.1rem; max-width: 39ch; margin: .85rem 0 1.25rem; }
+    .email {
+      display: inline-flex;
+      max-width: 100%;
+      padding: .78rem 1rem;
+      border-radius: .7rem;
+      background: var(--button);
+      color: var(--button-text);
+      font-weight: 650;
+      text-decoration: none;
+    }
+    .email svg { flex: none; }
+    .email:hover { text-decoration: underline; }
+    strong, summary { color: var(--ink); font-weight: 650; }
+    .report { border-left: .2rem solid var(--accent); padding-left: 1rem; margin-top: 1.5rem; }
+    .report a { font-weight: 650; }
+    .report p { font-size: .94rem; margin-top: .3rem; }
+    details { border-top: 1px solid var(--rule); }
+    summary { cursor: pointer; padding: 1rem 0; font-size: 1.075rem; }
+    summary::marker { color: var(--accent); }
+    summary:hover { color: var(--accent); }
+    details p { padding: 0 0 1.4rem; }
+    footer { border-top: 1px solid var(--rule); font-size: .9rem; color: var(--muted); }
+    @media (max-width: 40rem) {
+      .rook { display: none; }
+      header { gap: .45rem; }
+    }
+    @media (max-width: 23rem) {
+      .email svg { display: none; }
+      .email { padding-inline: .7rem; }
+    }
+    @media (forced-colors: active) {
+      [aria-current], .email { outline: 1px solid; }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header>
+    <div class="brand">
+      <svg width="30" height="30" viewBox="0 0 30 30" fill="currentColor" aria-hidden="true">
+        <rect x="1" y="1" width="13" height="13" rx="3"/>
+        <rect x="16" y="16" width="13" height="13" rx="3"/>
+        <rect x="16" y="1" width="13" height="13" rx="3" opacity=".38"/>
+        <rect x="1" y="16" width="13" height="13" rx="3" opacity=".38"/>
+      </svg>
+      SixFour Chess
+    </div>
+    <nav aria-label="Language">
+      <a lang="en" hreflang="en" href="index.html" aria-current="page">English</a>
+      <a lang="fr" hreflang="fr" href="fr.html">Français</a>
+      <a lang="it" hreflang="it" href="it.html">Italiano</a>
+    </nav>
+  </header>
+  <main id="main">
+    <div class="intro">
+      <div>
+        <h1>How can we help?</h1>
+        <p>Questions about a game or an issue with the app? Email the SixFour team.</p>
+        <a class="email" href="mailto:adouani.sas@gmail.com">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <rect x="2" y="4.5" width="20" height="15" rx="3"/>
+            <path d="M3 6l9 7 9-7"/>
+          </svg>
+          <span>adouani.sas@gmail.com</span>
+        </a>
+      </div>
+      <svg class="rook" width="144" height="144" viewBox="0 0 144 144" fill="currentColor" aria-hidden="true">
+        <circle cx="72" cy="72" r="72" fill="var(--wash)"/>
+        <path d="M42 35h12v10h12V35h12v10h12V35h12v21l-10 8H52l-10-8zM53 68h38l4 24H49zM48 96h48l5 8H43zM40 108h64v6H40z"/>
+      </svg>
+    </div>
+    <p>If something went wrong, tell us what happened and how to reproduce it. Include your iPhone model, iOS version and the SixFour version shown in <strong>Settings</strong> under <strong>About</strong>.</p>
+    <div class="report">
+      <a href="https://github.com/adouanisas/sixfour-chess/issues">Report a bug on GitHub</a>
+      <p>GitHub reports are public. Leave out personal information and crop any private details from screenshots.</p>
+    </div>
+    <section aria-labelledby="faq">
+      <h2 id="faq">Playing SixFour</h2>
+      <details>
+        <summary>Can I play offline?</summary>
+        <p>Before the first move, open <strong>Settings</strong> and choose a level from <strong>Easy</strong> through <strong>Expert</strong>. Moves and hints work offline. On <strong>Master</strong>, SixFour sends the board position to an online service for analysis.</p>
+      </details>
+      <details>
+        <summary>How do I get a hint?</summary>
+        <p>On your turn, tap <strong>Hint</strong> below the board to see a suggested move and its explanation. Tap <strong>Play this move</strong> to make it. You have three hints per game.</p>
+      </details>
+      <details>
+        <summary>Where can I replay a game?</summary>
+        <p>Open <strong>Settings</strong>, tap <strong>Played Games</strong> and choose a finished game. Use the controls below the board to step through the moves. To see the moves in your current game, tap <strong>Moves</strong> below the board.</p>
+      </details>
+    </section>
+  </main>
+  <footer>
+    <span>ADOUANI SAS</span>
+    <a href="../privacy/v2.2/">Privacy policy</a>
+  </footer>
+</body>
+</html>
