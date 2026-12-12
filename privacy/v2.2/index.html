@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>SixFour Chess - Privacy Policy</title>
-    <meta name="description" content="Privacy policy for SixFour Chess application - GDPR and CNIL compliant">
+    <meta name="description" content="Privacy policy for SixFour Chess 2.2.x">
     <style>
         * { margin: 0; padding: 0; box-sizing: border-box; }
 
@@ -298,7 +298,7 @@
         <header>
             <div class="logo">&#9823;</div>
             <h1>Privacy Policy for SixFour Chess 2.2.x</h1>
-            <p class="last-updated"><strong>Last Updated:</strong> April 30, 2026</p>
+            <p class="last-updated"><strong>Last Updated:</strong> December 12, 2026</p>
             <p class="publisher"><strong>Publisher:</strong> ADOUANI SAS</p>
             <p class="publisher"><strong>Application:</strong> SixFour - Chess Game (iOS)</p>
         </header>
@@ -335,18 +335,18 @@
             <div class="highlight">
                 <p>The app may use the network only in limited situations:</p>
                 <ul>
-                    <li><strong>Master difficulty:</strong> chess positions in FEN format may be sent to analysis services to compute a stronger AI move.</li>
-                    <li><strong>Privacy preferences:</strong> if optional analytics or crash reporting are enabled in a future release, they will be described here before any activation.</li>
+                    <li><strong>Master difficulty:</strong> SixFour may send the board position in FEN format for an AI move or a hint.</li>
+                    <li>Opening a policy or support link connects your browser to the destination site.</li>
                 </ul>
             </div>
 
             <h3>Cloud analysis for Master difficulty</h3>
-            <p>When you choose <strong>Master</strong> difficulty, SixFour may send a chess position in FEN format to external analysis providers in order to compute the AI move.</p>
+            <p>When you select <strong>Master</strong>, SixFour first requests an evaluation from Lichess Cloud Eval. If it cannot obtain a usable move, it can send the same position to Stockfish Online. These requests include the position and analysis settings.</p>
             <ul>
                 <li>No account is required</li>
                 <li>No email address is sent</li>
                 <li>No name, contacts, photos, or location data are sent</li>
-                <li>The transmitted content is limited to chess position data needed for analysis</li>
+                <li>SixFour does not send the full move history or your preferences with an analysis request</li>
             </ul>
 
             <h2>Third-party services</h2>
@@ -357,7 +357,7 @@
                 <li><a href="https://lichess.org">lichess.org</a></li>
                 <li><a href="https://stockfish.online">stockfish.online</a></li>
             </ul>
-            <p>These services receive chess position data in order to calculate a move. Their own privacy policies apply to the processing they perform.</p>
+            <p>These services receive chess position data to calculate a move or suggest one. Their own privacy policies apply to the processing they perform.</p>
 
             <h3>No advertising services</h3>
             <p>SixFour does not use:</p>
@@ -396,6 +396,7 @@
 
             <h2>Privacy preferences</h2>
             <p>SixFour includes privacy controls in the app. These preferences are stored locally on your device and applied immediately.</p>
+            <p>In version 2.2.2, the optional usage statistics setting controls local logs in debug builds. SixFour does not upload those logs. This setting is independent of the difficulty you select.</p>
             <p>The app is currently centered on local play. There is no online account, no matchmaking, and no player profile hosted by us.</p>
 
             <h2>Legal basis</h2>
